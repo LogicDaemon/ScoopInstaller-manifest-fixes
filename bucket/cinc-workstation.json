@@ -1,12 +1,12 @@
 {
-    "version": "26.4.1",
+    "version": "26.4.2",
     "description": "Cinc Workstation is a free-as-in-beer, open source build of Chef Workstation.",
     "homepage": "https://cinc.sh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://packages.cinc.sh/files/stable/cinc-workstation/26.4.1/windows/2012r2/cinc-workstation-26.4.1-1-x64.msi",
-            "hash": "24fa82955cd8e6e0d45e2b0fccca8e826d279d6f3273b39244c82e17ed0d6d5a"
+            "url": "https://packages.cinc.sh/files/stable/cinc-workstation/26.4.2/windows/2012r2/cinc-workstation-26.4.2-1-x64.msi",
+            "hash": "11e4053832f57e64b64330ca4e912c28e5a88ee6571afd6ce2259e3cda2890d4"
         }
     },
     "depends": "7zip",
